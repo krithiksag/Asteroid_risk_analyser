@@ -1,7 +1,7 @@
 #  NASA Asteroid Risk Analyzer
 
  **Live App:**  
- [Launch Streamlit App](https://<your_streamlit_link>.streamlit.app)
+ [Launch Streamlit App](https://asteroidriskanalyser-sdrfqh5csjmzmu4vqn9chl.streamlit.app/)
 
 ---
 
@@ -133,9 +133,9 @@ LangSmith
 
 NASA NeoWs API
 
-🔗 Deployment
-👉 Launch App:
-🌐 https://<your_streamlit_link>.streamlit.app
+ Deployment
+ Launch App:
+ https://asteroidriskanalyser-sdrfqh5csjmzmu4vqn9chl.streamlit.app/
 
 👨‍💻 Author
 Krithik Sagala
