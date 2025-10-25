@@ -1,2 +1,13 @@
+# Virtual environment
 asteroid_env/
+
+# Environment variables
 .env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data & models (optional)
+*.csv
+*.pkl
