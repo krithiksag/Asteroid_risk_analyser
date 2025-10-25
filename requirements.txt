@@ -1,0 +1,14 @@
+python-dotenv
+requests
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+streamlit
+matplotlib
+groq
+langchain
+langgraph
+langsmith
+pymongo
